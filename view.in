@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cadence Desk · 画面为什么会顿一下？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ec;color:#162e33;font:16px/1.48 "Microsoft YaHei UI",Arial,sans-serif}main{max-width:1220px;margin:auto;padding:24px 36px}header,.row,nav,.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:2px solid;padding-bottom:13px}h1,h2,p,figure{margin:0}h1{font-size:clamp(24px,3vw,36px);line-height:1.3;letter-spacing:-1px}h2{font-size:18px}strong{font-weight:750}small,.label,button,big,code{font-family:Consolas,monospace}small,.label{font-size:13px;letter-spacing:.6px;font-weight:bold}small{color:#506468}.brand{font:900 23px Arial;letter-spacing:-.9px}.brand i{display:inline-block;background:repeating-linear-gradient(90deg,#ef723d 0 5px,transparent 5px 9px);width:32px;height:18px;vertical-align:middle}button{padding:10px 15px;background:none;border:1px solid #b7c2bc;cursor:pointer;border-radius:6px;color:inherit;font-size:15px;font-weight:700}button[aria-pressed=true]{color:#fff;background:#193f43;border-color:#193f43}button:focus-visible,summary:focus-visible{outline:3px solid #db6538;outline-offset:3px}button:hover{border-color:#21585c}.top{margin:20px 0 16px}nav{gap:7px}nav button{flex:1;white-space:nowrap}section{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}article{background:#fffefa;border:1px solid #ccd1c9;border-radius:12px;padding:21px;min-width:0}.panel{background:#15373c;color:#f8f7f3;border:none}.panel small{color:#c0d5cf}big{font-weight:bold;font-size:28px;letter-spacing:-1px}.chart{width:100%;height:92px;display:block;margin:8px 0 3px}article p{font-size:15px;margin-top:10px}.tag{padding:4px 9px;font-size:13px;font-weight:bold;border-radius:5px;color:#166051;background:#daf3e7}.warn{background:#ffdfc8;color:#933814}.ledger{display:flex;gap:5px;margin:18px 0 8px}.tick{background:#a9e1cd;border-radius:4px;height:51px;display:grid;place-items:center;font:700 18px Consolas;color:#18443d}.short{background:#ffb77e;color:#592310}.meta{color:#496462;font-size:14px}.raw{font:15px/1.55 Consolas,monospace;padding:11px 13px;border-radius:6px;background:#f0f2ed;white-space:pre-wrap;overflow-wrap:anywhere;margin:11px 0 5px}.frames{display:flex;gap:7px;margin:12px 0 6px}.frame{flex:1;min-width:0}.frame img{width:100%;display:block;border-radius:4px}.frame span{display:block;text-align:center;font:13px Consolas;margin-top:4px}.frame.mark img{box-shadow:0 0 0 3px #ef723d}.conclusion{border-left:6px solid #158672;background:#e5f3e9}.conclusion.stop{background:#ffebd9;border-color:#db6538}.result{font-size:24px;margin:10px 0 4px}footer{font-size:13px;margin:16px 0;color:#4f6361}details{margin-top:12px}summary{cursor:pointer;font-weight:700}#mode button{font:600 14px Arial;padding:7px 12px}#mode{display:flex;gap:4px}#mode button[disabled]{opacity:.4;cursor:default}.space{margin-top:12px}#answer{display:block}#trace{background:#1e464a;border-radius:6px}.muted{font-size:13px}.wide{grid-column:1/-1}#shifts{margin-top:7px}#description{font-size:15px}
+@media(max-width:805px){main{padding:16px}section{grid-template-columns:1fr;gap:10px}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav button{padding:8px;font-size:14px}.top{margin:12px 0}article{padding:15px}header small{font-size:11px}.brand{font-size:19px}big{font-size:24px}}
+</style><main>
+<header><div class="brand"><i></i> CADENCE DESK</div><small>WINDOWS　/　D3DKMT　+　FFmpeg　+　Spark 1.7B　 ·　离线回放</small></header>
+<div class="top"><h1>画面顿了一下，先查哪一环？</h1><div id="mode"><button id="base">原始输入</button><button id="brief">精简输入</button></div></div>
+<nav id="tabs" aria-label="测试用例"></nav>
+<section aria-live="polite">
+<article class="panel"><div class="row"><h2>01　内屏刷新信号</h2><small id="capture"></small></div><div class="row space"><big id="frequency"></big><small id="period"></small></div><svg id="trace" class="chart" viewBox="0 0 520 96" role="img" aria-label="相邻垂直消隐事件间隔曲线，范围 0 到 18 毫秒"></svg><div class="row"><small>0–18 ms　·　按时间排列</small><small id="peak"></small></div><p id="tracehint"></p></article>
+<article><div class="row"><h2>02　片源与理想刷新分配</h2><span id="format" class="tag"></span></div><div class="ledger" id="ticks"></div><div id="description"></div>
+<div id="stills"></div><p id="cliptext" class="meta"></p></article>
+<article><div class="row"><h2>03　Spark 原始回答</h2><small id="delay"></small></div><div class="raw" id="answer"></div><div class="meta" id="shifts"></div><details><summary>查看实际输入及推理设置</summary><div class="raw" id="request"></div></details></article>
+<article class="conclusion" id="outcome"><div class="row"><h2>04　交叉核验</h2><span class="tag" id="pass"></span></div><h2 id="next" class="result"></h2><p id="tip"></p><p id="why" class="meta"></p></article>
+</section>
+<footer>一次 360 个间隔的 Windows 驱动层测量，六条自制匀速测试片。条形宽度表示每帧停留的刷新次数。刷新分配按固定刷新率、零起始相位预测，没有测量播放器实际送帧或面板发光。E 仅人为移除第 101 个事件。两轮分数为完整字段匹配数，分母不同。<details><summary>复核方法与适用范围</summary><p>FFprobe 核对逐帧时间戳，FFmpeg 将解码后的灰度图逐帧做 SHA-256 摘要。编号从 1 开始。测试片每帧都应移动，普通素材可能有意停顿。离线查看无需联网。A 至 E 可切换两轮，F、G 只用于第二轮。所有推理结果来自已保存的实测，切换案例不会再次调用模型。</p></details></footer></main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id), set=(id,v)=>$(id).textContent=v;
+const titles={A:'24 fps',B:'25 fps',C:'24 + 重复',D:'25 + 重复',E:'信号缺口',F:'30 fps',G:'50 fps'};
+let current='B',mode='baseline';
+for(const k of Object.keys(titles)){const b=document.createElement('button'); b.id='tab'+k;b.textContent=k+' '+titles[k];b.onclick=()=>{current=k;if('FG'.includes(k))mode='cards';render()};$('tabs').append(b)}
+$('base').onclick=()=>{mode='baseline';render()};$('brief').onclick=()=>{mode='cards';render()};
+function render(){
+const k=current,x=data.rows[k],m=x.display,r=data[mode][k],v=r.checked,h=x.ideal_ticks_per_frame_one_cycle;
+for(const n of Object.keys(titles))$('tab'+n).setAttribute('aria-pressed',n===k);
+$('base').disabled='FG'.includes(k);$('base').setAttribute('aria-pressed',mode==='baseline');$('brief').setAttribute('aria-pressed',mode==='cards');
+set('capture',k==='E'?'人为删点 · 359 个间隔':'实测 · '+m.intervals+' 个间隔');
+set('frequency',m.nominal_hz+' Hz');set('period','间隔中位数 '+m.median_ms.toFixed(3)+' ms');
+const t=data.trace.offsets_ns.filter((_,i)=>k!=='E'||i!==100),points=t.slice(1).map((s,i)=>[i*519/(t.length-2),96-96*(s-t[i])/18000000].join(',')).join(' ');
+$('trace').innerHTML='<path d="M0 52H520M0 8H520" stroke="#598184" stroke-dasharray="4 4"/><polyline stroke="'+(m.valid?'#97e6cc':'#ffac6f')+'" fill="none" stroke-width="2" points="'+points+'"/>';
+set('peak','最大间隔 '+m.max_ms.toFixed(3)+' ms');
+set('tracehint',m.valid?'采样通过。以标称刷新率分析固定节奏，不能据此断定播放器是否丢帧。':'同一段测量少了一个事件。先复测，不凭间隔推断画面丢帧。');
+set('format',x.clip_fps+' fps　·　FFV1');$('ticks').replaceChildren();
+for(const count of (h.length===1?Array(5).fill(h[0]):h)){let d=document.createElement('div');d.className='tick'+(count<Math.max(...h)?' short':'');d.style.flex=count;d.textContent=count;$('ticks').append(d)}
+set('description',!h.length?'测量未通过，暂停刷新分配预测。':h.length===1?'连续五帧停留相同，每帧 '+h[0]+' 次刷新。':'一个周期内各帧时长不等。橙色帧少停留一次刷新。');
+$('stills').replaceChildren();
+if('AC'.includes(k)){let d=document.createElement('div');d.className='frames';data.frames[k].forEach((p,i)=>{let f=document.createElement('figure');f.className='frame'+(i===1&&v.frame?' mark':'');f.innerHTML='<img alt="实测解码帧" src="data:image/png;base64,'+p+'"><span>#'+(12+i)+'</span>';d.append(f)});$('stills').append(d)}
+set('cliptext',v.frame?'第 12、13 帧解码后完全相同，时间戳仍等间隔。':x.clip_fps*2+' 帧均已核查，未发现相邻重复帧。时间戳等间隔。');
+set('delay',r.elapsed_ms+' ms · CPU');set('answer',r.visible);
+const score=(m,ks)=>[...ks].filter(n=>data[m][n].accepted).length+'/'+ks.length;
+set('base','原始输入 · '+score('baseline','ABCDE'));set('brief','精简输入 · '+score('cards','ABCDEFG'));
+set('shifts',mode==='baseline'?'完整输入 · 前五组 '+score(mode,'ABCDE'):'精简输入 · 原五组 '+score(mode,'ABCDE')+'，新增两组 '+score(mode,'FG'));
+set('request',r.input+'\n\n'+JSON.stringify(data[mode].settings,null,2));
+$('outcome').classList.toggle('stop',!r.accepted);$('pass').className='tag'+(r.accepted?'':' warn');set('pass',r.accepted?'回答与证据一致':'已拦截 · 使用规则结果');
+const hints={PLAYER:['查看播放器的丢帧计数','片源和理想刷新分配都没有提示异常。复现时查看播放器统计，再判断是否需要改动素材。'],DISPLAY:['先在整倍刷新率下复看','保留原片帧率。在支持 '+x.clip_fps+' fps 整数倍刷新的设备上对比同一段平移，例如 '+(x.clip_fps*4)+' Hz。'],SOURCE:['回看源文件第 12–14 帧','匀速标尺在第 13 帧停止移动。先查导出前后的画面，再排查显示端。不要自动删除帧。'],REMEASURE:['重新采集刷新信号','确认活动显示器及刷新模式，重新记录完整的 361 个事件。保持源片不变。']};
+set('next',hints[v.first_check][0]);set('tip',hints[v.first_check][1]);
+let a={};try{a=JSON.parse(r.visible)}catch{};const bad=Object.keys(v).filter(q=>v[q]!==a[q]);set('why',r.accepted?'首查项、重复帧编号、刷新节奏三项均核对通过。':'核验不符项　'+bad.map(q=>q+' → '+v[q]).join('，'));
+}render();
+</script></html>

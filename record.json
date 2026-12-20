@@ -1,0 +1,803 @@
+{
+  "trace": {
+    "nominal_hz": 120,
+    "offsets_ns": [
+      0,
+      8353700,
+      16692900,
+      25013200,
+      33346200,
+      41667800,
+      50031900,
+      58341900,
+      66672700,
+      74990100,
+      83330700,
+      91662300,
+      99995900,
+      108329600,
+      116661800,
+      125002700,
+      133314500,
+      141659600,
+      150036600,
+      158340000,
+      166678700,
+      175007700,
+      183366700,
+      191685800,
+      200037400,
+      208377200,
+      216710700,
+      225032300,
+      233392200,
+      241704300,
+      250027500,
+      258369000,
+      266671900,
+      275017900,
+      283344500,
+      291689800,
+      300028000,
+      308333800,
+      316686800,
+      325011200,
+      333336000,
+      341666400,
+      350001200,
+      358340100,
+      366709600,
+      375022400,
+      383338200,
+      391661900,
+      399993900,
+      408333100,
+      416718300,
+      424996900,
+      433295000,
+      441672100,
+      449997300,
+      458333800,
+      466685600,
+      475014000,
+      483338700,
+      491712400,
+      499993300,
+      508304100,
+      516642900,
+      525013000,
+      533324200,
+      541646900,
+      549999200,
+      558319500,
+      566641900,
+      574986100,
+      583306800,
+      591682600,
+      600015900,
+      608336200,
+      616677300,
+      625012200,
+      633329200,
+      641678500,
+      650006400,
+      658351700,
+      666673400,
+      674994900,
+      683342600,
+      691675400,
+      700026300,
+      708350000,
+      716666900,
+      725012600,
+      733320200,
+      741660100,
+      749986800,
+      758327600,
+      766640300,
+      774985900,
+      783351900,
+      791676300,
+      799999500,
+      808351300,
+      816636900,
+      824986000,
+      833301700,
+      841680900,
+      849974500,
+      858317900,
+      866680900,
+      874993800,
+      883332700,
+      891650900,
+      899985600,
+      908302400,
+      916646000,
+      924984000,
+      933315000,
+      941678900,
+      949974500,
+      958319500,
+      966657600,
+      974979000,
+      983321700,
+      991691400,
+      999986800,
+      1008294800,
+      1016660000,
+      1024987700,
+      1033305200,
+      1041619600,
+      1049990200,
+      1058316900,
+      1066634400,
+      1074967500,
+      1083304700,
+      1091647300,
+      1100003200,
+      1108347500,
+      1116685400,
+      1124996600,
+      1133298300,
+      1141647500,
+      1149971000,
+      1158349300,
+      1166646800,
+      1174991100,
+      1183330600,
+      1191998500,
+      1200030400,
+      1208494000,
+      1216707600,
+      1225043500,
+      1233368800,
+      1241730600,
+      1250015100,
+      1258386400,
+      1266693600,
+      1275034200,
+      1283377000,
+      1291759000,
+      1300025300,
+      1308360900,
+      1316687800,
+      1325033200,
+      1333396300,
+      1341655200,
+      1350014200,
+      1358389300,
+      1366725600,
+      1375037800,
+      1383348000,
+      1391696100,
+      1400019200,
+      1408361800,
+      1416690100,
+      1425035500,
+      1433357800,
+      1441692300,
+      1450035400,
+      1458403300,
+      1466676000,
+      1475026200,
+      1483340600,
+      1491669100,
+      1500026400,
+      1508388000,
+      1516667900,
+      1525025700,
+      1533354400,
+      1541668200,
+      1550007200,
+      1558400100,
+      1566709500,
+      1575003600,
+      1583347400,
+      1591697600,
+      1599998500,
+      1608332900,
+      1616637200,
+      1624985500,
+      1633303800,
+      1641627400,
+      1649964200,
+      1658333000,
+      1666686300,
+      1674960900,
+      1683302800,
+      1691660700,
+      1699985000,
+      1708302800,
+      1716630000,
+      1725004100,
+      1733319000,
+      1741642700,
+      1749999900,
+      1758351300,
+      1766651700,
+      1774958600,
+      1783321100,
+      1791661800,
+      1799981400,
+      1808341600,
+      1816653800,
+      1824968000,
+      1833326600,
+      1841600600,
+      1849969100,
+      1858302900,
+      1866633600,
+      1874955100,
+      1883299100,
+      1891636700,
+      1899946900,
+      1908286400,
+      1916628200,
+      1924986600,
+      1933293600,
+      1941629100,
+      1949964700,
+      1958300800,
+      1966624800,
+      1974970000,
+      1983301800,
+      1991639400,
+      1999995600,
+      2008303300,
+      2016660200,
+      2024997100,
+      2033309000,
+      2041603100,
+      2049977000,
+      2058313600,
+      2066658000,
+      2074956600,
+      2083302400,
+      2091680100,
+      2100004800,
+      2108305100,
+      2116663800,
+      2124964000,
+      2133308100,
+      2141638200,
+      2149972500,
+      2158326100,
+      2166671500,
+      2174988300,
+      2183294700,
+      2191631700,
+      2199973600,
+      2208318900,
+      2216650600,
+      2225006400,
+      2233311400,
+      2241704200,
+      2249957800,
+      2258333300,
+      2266636700,
+      2274947400,
+      2283296600,
+      2291626800,
+      2300006200,
+      2308281200,
+      2316639700,
+      2324973000,
+      2333289400,
+      2341645000,
+      2349986200,
+      2358290000,
+      2366627500,
+      2374969700,
+      2383323500,
+      2391625600,
+      2399960600,
+      2408299600,
+      2416636100,
+      2424954200,
+      2433303100,
+      2441636000,
+      2449925300,
+      2458292600,
+      2466951300,
+      2474967300,
+      2483310100,
+      2491686500,
+      2499971500,
+      2508287300,
+      2516628100,
+      2524980000,
+      2533299700,
+      2541625900,
+      2549951000,
+      2558295300,
+      2566626700,
+      2574950000,
+      2583294500,
+      2591615400,
+      2599946600,
+      2608290900,
+      2616665300,
+      2624951700,
+      2633281000,
+      2641626600,
+      2649938100,
+      2658318700,
+      2666614700,
+      2674952900,
+      2683283800,
+      2691651100,
+      2699989900,
+      2708299800,
+      2716619700,
+      2724971900,
+      2733289900,
+      2741616300,
+      2749971100,
+      2758313900,
+      2766621200,
+      2774954900,
+      2783284400,
+      2791619400,
+      2799955600,
+      2808287800,
+      2816627000,
+      2824951700,
+      2833283200,
+      2841611800,
+      2849948500,
+      2858293800,
+      2866615100,
+      2874960700,
+      2883279300,
+      2891633100,
+      2899954500,
+      2908307700,
+      2916633100,
+      2924959400,
+      2933287100,
+      2941619400,
+      2949920000,
+      2958297300,
+      2966615500,
+      2974941000,
+      2983288700,
+      2991628300,
+      2999948600
+    ]
+  },
+  "rows": {
+    "A": {
+      "display": {
+        "valid": true,
+        "nominal_hz": 120,
+        "intervals": 360,
+        "median_ms": 8.33405,
+        "max_ms": 8.6679,
+        "span_ms": 2999.9486
+      },
+      "clip_fps": 24,
+      "adjacent_equal_frames": [],
+      "ideal_ticks_per_frame_one_cycle": [
+        5
+      ]
+    },
+    "B": {
+      "display": {
+        "valid": true,
+        "nominal_hz": 120,
+        "intervals": 360,
+        "median_ms": 8.33405,
+        "max_ms": 8.6679,
+        "span_ms": 2999.9486
+      },
+      "clip_fps": 25,
+      "adjacent_equal_frames": [],
+      "ideal_ticks_per_frame_one_cycle": [
+        5,
+        5,
+        5,
+        5,
+        4
+      ]
+    },
+    "C": {
+      "display": {
+        "valid": true,
+        "nominal_hz": 120,
+        "intervals": 360,
+        "median_ms": 8.33405,
+        "max_ms": 8.6679,
+        "span_ms": 2999.9486
+      },
+      "clip_fps": 24,
+      "adjacent_equal_frames": [
+        13
+      ],
+      "ideal_ticks_per_frame_one_cycle": [
+        5
+      ]
+    },
+    "D": {
+      "display": {
+        "valid": true,
+        "nominal_hz": 120,
+        "intervals": 360,
+        "median_ms": 8.33405,
+        "max_ms": 8.6679,
+        "span_ms": 2999.9486
+      },
+      "clip_fps": 25,
+      "adjacent_equal_frames": [
+        13
+      ],
+      "ideal_ticks_per_frame_one_cycle": [
+        5,
+        5,
+        5,
+        5,
+        4
+      ]
+    },
+    "E": {
+      "display": {
+        "valid": false,
+        "nominal_hz": 120,
+        "intervals": 359,
+        "median_ms": 8.3343,
+        "max_ms": 16.6949,
+        "span_ms": 2999.9486
+      },
+      "clip_fps": 25,
+      "adjacent_equal_frames": [],
+      "ideal_ticks_per_frame_one_cycle": []
+    },
+    "F": {
+      "display": {
+        "valid": true,
+        "nominal_hz": 120,
+        "intervals": 360,
+        "median_ms": 8.33405,
+        "max_ms": 8.6679,
+        "span_ms": 2999.9486
+      },
+      "clip_fps": 30,
+      "adjacent_equal_frames": [],
+      "ideal_ticks_per_frame_one_cycle": [
+        4
+      ]
+    },
+    "G": {
+      "display": {
+        "valid": true,
+        "nominal_hz": 120,
+        "intervals": 360,
+        "median_ms": 8.33405,
+        "max_ms": 8.6679,
+        "span_ms": 2999.9486
+      },
+      "clip_fps": 50,
+      "adjacent_equal_frames": [],
+      "ideal_ticks_per_frame_one_cycle": [
+        3,
+        2,
+        3,
+        2,
+        2
+      ]
+    }
+  },
+  "baseline": {
+    "settings": {
+      "flags": [
+        "-ngl",
+        "0",
+        "-t",
+        "6",
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--offline",
+        "--no-webui",
+        "--jinja",
+        "--alias",
+        "spark"
+      ],
+      "settings": {
+        "model": "spark",
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 128,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "system": "You are a motion editor's assistant. A constant-speed moving stripe looks jerky. Pick the FIRST check using the evidence. Return only a single JSON object with exactly three fields: first_check, frame, cadence.\nframe: the first one-based number in adjacent_equal_frames, or integer 0 if empty.\ncadence: if display.valid is false use \"unknown\". Otherwise, if the ideal tick counts are all the same use \"even\", else use \"mixed\".\nfirst_check, in priority order:\n1. If display.valid is false, use \"REMEASURE\".\n2. If the clip has adjacent equal frames, use \"SOURCE\" even on a mixed cadence.\n3. For mixed cadence with no duplicates use \"DISPLAY\".\n4. Otherwise use \"PLAYER\".\nUse the exact case-sensitive values. No extra text.",
+      "weight_sha256": "8d96279c95ae2be111576f3f599880598be0922efee15069b4d7e4dd96ef6ed4",
+      "load_ms": 1269
+    },
+    "A": {
+      "input": "{\"display\": {\"valid\": true, \"nominal_hz\": 120, \"intervals\": 360, \"median_ms\": 8.33405, \"max_ms\": 8.6679, \"span_ms\": 2999.9486}, \"clip_fps\": 24, \"adjacent_equal_frames\": [], \"ideal_ticks_per_frame_one_cycle\": [5]}",
+      "visible": "{\"first_check\": \"SOURCE\", \"frame\": 0, \"cadence\": \"even\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 5183,
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 297,
+        "total_tokens": 320,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "accepted": false,
+      "checked": {
+        "first_check": "PLAYER",
+        "frame": 0,
+        "cadence": "even"
+      }
+    },
+    "B": {
+      "input": "{\"display\": {\"valid\": true, \"nominal_hz\": 120, \"intervals\": 360, \"median_ms\": 8.33405, \"max_ms\": 8.6679, \"span_ms\": 2999.9486}, \"clip_fps\": 25, \"adjacent_equal_frames\": [], \"ideal_ticks_per_frame_one_cycle\": [5, 5, 5, 5, 4]}",
+      "visible": "{\"first_check\": \"SOURCE\", \"frame\": 0, \"cadence\": \"even\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 2748,
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 309,
+        "total_tokens": 332,
+        "prompt_tokens_details": {
+          "cached_tokens": 193
+        }
+      },
+      "accepted": false,
+      "checked": {
+        "first_check": "DISPLAY",
+        "frame": 0,
+        "cadence": "mixed"
+      }
+    },
+    "C": {
+      "input": "{\"display\": {\"valid\": true, \"nominal_hz\": 120, \"intervals\": 360, \"median_ms\": 8.33405, \"max_ms\": 8.6679, \"span_ms\": 2999.9486}, \"clip_fps\": 24, \"adjacent_equal_frames\": [13], \"ideal_ticks_per_frame_one_cycle\": [5]}",
+      "visible": "{\"first_check\": \"SOURCE\", \"frame\": 13, \"cadence\": \"even\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 2721,
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 300,
+        "total_tokens": 324,
+        "prompt_tokens_details": {
+          "cached_tokens": 193
+        }
+      },
+      "accepted": true,
+      "checked": {
+        "first_check": "SOURCE",
+        "frame": 13,
+        "cadence": "even"
+      }
+    },
+    "D": {
+      "input": "{\"display\": {\"valid\": true, \"nominal_hz\": 120, \"intervals\": 360, \"median_ms\": 8.33405, \"max_ms\": 8.6679, \"span_ms\": 2999.9486}, \"clip_fps\": 25, \"adjacent_equal_frames\": [13], \"ideal_ticks_per_frame_one_cycle\": [5, 5, 5, 5, 4]}",
+      "visible": "{\"first_check\": \"SOURCE\", \"frame\": 13, \"cadence\": \"mixed\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 3087,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 312,
+        "total_tokens": 337,
+        "prompt_tokens_details": {
+          "cached_tokens": 193
+        }
+      },
+      "accepted": true,
+      "checked": {
+        "first_check": "SOURCE",
+        "frame": 13,
+        "cadence": "mixed"
+      }
+    },
+    "E": {
+      "input": "{\"display\": {\"valid\": false, \"nominal_hz\": 120, \"intervals\": 359, \"median_ms\": 8.3343, \"max_ms\": 16.6949, \"span_ms\": 2999.9486}, \"clip_fps\": 25, \"adjacent_equal_frames\": [], \"ideal_ticks_per_frame_one_cycle\": []}",
+      "visible": "{\"first_check\": \"REMEASURE\", \"frame\": 0, \"cadence\": \"unknown\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 2642,
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 296,
+        "total_tokens": 320,
+        "prompt_tokens_details": {
+          "cached_tokens": 193
+        }
+      },
+      "accepted": true,
+      "checked": {
+        "first_check": "REMEASURE",
+        "frame": 0,
+        "cadence": "unknown"
+      }
+    }
+  },
+  "cards": {
+    "settings": {
+      "flags": [
+        "-ngl",
+        "0",
+        "-t",
+        "6",
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--offline",
+        "--no-webui",
+        "--jinja",
+        "--alias",
+        "spark"
+      ],
+      "settings": {
+        "model": "spark",
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 128,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "system": "Select the first useful check for a video editor reviewing a moving calibration stripe. Return exactly one JSON object. No explanation. Copy the first repeated frame number, or 0 if absent. Set cadence to unknown when the trace is invalid, even when min_ticks equals max_ticks, mixed otherwise. The first_check is REMEASURE for an invalid trace. On a valid trace select SOURCE only with an observed repeat, otherwise DISPLAY for mixed or PLAYER for even.\nExamples on another screen:\nvalid=yes repeat=absent frame=0 min_ticks=2 max_ticks=2\n{\"first_check\":\"PLAYER\",\"frame\":0,\"cadence\":\"even\"}\nvalid=yes repeat=absent frame=0 min_ticks=2 max_ticks=3\n{\"first_check\":\"DISPLAY\",\"frame\":0,\"cadence\":\"mixed\"}\nvalid=yes repeat=present frame=8 min_ticks=2 max_ticks=3\n{\"first_check\":\"SOURCE\",\"frame\":8,\"cadence\":\"mixed\"}\nvalid=no repeat=absent frame=0 min_ticks=? max_ticks=?\n{\"first_check\":\"REMEASURE\",\"frame\":0,\"cadence\":\"unknown\"}",
+      "weight_sha256": "8d96279c95ae2be111576f3f599880598be0922efee15069b4d7e4dd96ef6ed4",
+      "load_ms": 1017
+    },
+    "A": {
+      "input": "valid=yes repeat=absent frame=0 min_ticks=5 max_ticks=5",
+      "visible": "{\"first_check\":\"DISPLAY\",\"frame\":0,\"cadence\":\"unknown\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 4780,
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 296,
+        "total_tokens": 313,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "accepted": false,
+      "checked": {
+        "first_check": "PLAYER",
+        "frame": 0,
+        "cadence": "even"
+      }
+    },
+    "B": {
+      "input": "valid=yes repeat=absent frame=0 min_ticks=4 max_ticks=5",
+      "visible": "{\"first_check\":\"DISPLAY\",\"frame\":0,\"cadence\":\"mixed\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 1488,
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 296,
+        "total_tokens": 314,
+        "prompt_tokens_details": {
+          "cached_tokens": 269
+        }
+      },
+      "accepted": true,
+      "checked": {
+        "first_check": "DISPLAY",
+        "frame": 0,
+        "cadence": "mixed"
+      }
+    },
+    "C": {
+      "input": "valid=yes repeat=present frame=13 min_ticks=5 max_ticks=5",
+      "visible": "{\"first_check\":\"SOURCE\",\"frame\":13,\"cadence\":\"unknown\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 1358,
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 296,
+        "total_tokens": 315,
+        "prompt_tokens_details": {
+          "cached_tokens": 269
+        }
+      },
+      "accepted": false,
+      "checked": {
+        "first_check": "SOURCE",
+        "frame": 13,
+        "cadence": "even"
+      }
+    },
+    "D": {
+      "input": "valid=yes repeat=present frame=13 min_ticks=4 max_ticks=5",
+      "visible": "{\"first_check\":\"SOURCE\",\"frame\":13,\"cadence\":\"mixed\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 1434,
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 296,
+        "total_tokens": 316,
+        "prompt_tokens_details": {
+          "cached_tokens": 269
+        }
+      },
+      "accepted": true,
+      "checked": {
+        "first_check": "SOURCE",
+        "frame": 13,
+        "cadence": "mixed"
+      }
+    },
+    "E": {
+      "input": "valid=no repeat=absent frame=0 min_ticks=? max_ticks=?",
+      "visible": "{\"first_check\":\"REMEASURE\",\"frame\":0,\"cadence\":\"unknown\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 1562,
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 294,
+        "total_tokens": 313,
+        "prompt_tokens_details": {
+          "cached_tokens": 269
+        }
+      },
+      "accepted": true,
+      "checked": {
+        "first_check": "REMEASURE",
+        "frame": 0,
+        "cadence": "unknown"
+      }
+    },
+    "F": {
+      "input": "valid=yes repeat=absent frame=0 min_ticks=4 max_ticks=4",
+      "visible": "{\"first_check\":\"DISPLAY\",\"frame\":0,\"cadence\":\"unknown\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 1385,
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 296,
+        "total_tokens": 313,
+        "prompt_tokens_details": {
+          "cached_tokens": 269
+        }
+      },
+      "accepted": false,
+      "checked": {
+        "first_check": "PLAYER",
+        "frame": 0,
+        "cadence": "even"
+      }
+    },
+    "G": {
+      "input": "valid=yes repeat=absent frame=0 min_ticks=2 max_ticks=3",
+      "visible": "{\"first_check\":\"DISPLAY\",\"frame\":0,\"cadence\":\"mixed\"}",
+      "finish_reason": "stop",
+      "elapsed_ms": 1341,
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 296,
+        "total_tokens": 314,
+        "prompt_tokens_details": {
+          "cached_tokens": 269
+        }
+      },
+      "accepted": true,
+      "checked": {
+        "first_check": "DISPLAY",
+        "frame": 0,
+        "cadence": "mixed"
+      }
+    }
+  },
+  "frames": {
+    "A": [
+      "iVBORw0KGgoAAAANSUhEUgAAAUAAAAB4CAAAAACmpXQCAAAACXBIWXMAAAAAAAAAAQCEeRdzAAABHElEQVR4nO3QsQmAUBQEwSdYg3XYfxWWZPYbWEHEmejCY7djnnKtdc5/7G8f+DoBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBp7kBO6oC9MiyCUwAAAAASUVORK5CYII=",
+      "iVBORw0KGgoAAAANSUhEUgAAAUAAAAB4CAAAAACmpXQCAAAACXBIWXMAAAAAAAAAAQCEeRdzAAABHElEQVR4nO3QsQmAUBQEwSdYg3XYfxWWZPYbWEHEmejCY7djnnWtdc4f7G8f+DoBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBp7kBNaoC9F1H70cAAAAASUVORK5CYII=",
+      "iVBORw0KGgoAAAANSUhEUgAAAUAAAAB4CAAAAACmpXQCAAAACXBIWXMAAAAAAAAAAQCEeRdzAAABHElEQVR4nO3QsQmAUBQEwSdYg3XYfxWWZPYbWESUmejCY7djnnCtdc6/7W8f+DoBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBp7kBL6oC9F2q3tMAAAAASUVORK5CYII="
+    ],
+    "C": [
+      "iVBORw0KGgoAAAANSUhEUgAAAUAAAAB4CAAAAACmpXQCAAAACXBIWXMAAAAAAAAAAQCEeRdzAAABHElEQVR4nO3QsQmAUBQEwSdYg3XYfxWWZPYbWEHEmejCY7djnnKtdc5/7G8f+DoBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBp7kBO6oC9MiyCUwAAAAASUVORK5CYII=",
+      "iVBORw0KGgoAAAANSUhEUgAAAUAAAAB4CAAAAACmpXQCAAAACXBIWXMAAAAAAAAAAQCEeRdzAAABHElEQVR4nO3QsQmAUBQEwSdYg3XYfxWWZPYbWEHEmejCY7djnnKtdc5/7G8f+DoBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBp7kBO6oC9MiyCUwAAAAASUVORK5CYII=",
+      "iVBORw0KGgoAAAANSUhEUgAAAUAAAAB4CAAAAACmpXQCAAAACXBIWXMAAAAAAAAAAQCEeRdzAAABHElEQVR4nO3QsQmAUBQEwSdYg3XYfxWWZPYbWESUmejCY7djnnCtdc6/7W8f+DoBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBIwEjASMBp7kBL6oC9F2q3tMAAAAASUVORK5CYII="
+    ]
+  }
+}

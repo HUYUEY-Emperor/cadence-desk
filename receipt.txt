@@ -1,0 +1,38 @@
+SkillHub github/ffmpeg 1.0.0 versionId 14454
+SKILL.md  SHA256 0ba0b32793b57b3386ecb26ef43e610d360eda4608928e7a1d4038ad2d1a917c
+FFmpeg 9.0.2-essentials_build-www.gyan.dev
+ffprobe 2023-02-13-git-2296078397-essentials_build-www.gyan.dev
+
+01 / D3DKMT   Windows primary output | after eight warm-up waits
+first 5 offsets [ns] [0, 8353700, 16692900, 25013200, 33346200]
+360 intervals / 2999.9486 ms / 120 Hz nominal
+
+02 / ffprobe -show_entries stream=codec_name,avg_frame_rate,time_base:frame=pts B.avi
+{'codec_name': 'ffv1', 'width': 320, 'height': 120, 'avg_frame_rate': '25/1', 'time_base': '1/25'}
+ffmpeg -i B.avi -map 0:v:0 -fps_mode passthrough -f framehash -hash sha256 pipe:1
+decoded 50 frames | adjacent matches []
+
+03 / Spark-X2.6-1.7B Q8_0   CPU | greedy | thinking off | case B
+user input
+{
+ "display": {
+  "valid": true,
+  "nominal_hz": 120,
+  "intervals": 360,
+  "median_ms": 8.33405,
+  "max_ms": 8.6679,
+  "span_ms": 2999.9486
+ },
+ "clip_fps": 25,
+ "adjacent_equal_frames": [],
+ "ideal_ticks_per_frame_one_cycle": [
+  5,
+  5,
+  5,
+  5,
+  4
+ ]
+}
+visible response 2748 ms
+{"first_check": "SOURCE", "frame": 0, "cadence": "even"}
+accepted False | checked {"first_check": "DISPLAY", "frame": 0, "cadence": "mixed"}
